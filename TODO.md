@@ -52,6 +52,7 @@ Priorities reflect current validated workflow evidence. Product and architectura
 - [ ] Implement natural-speech-first fitting and enforce configured speed ceilings and warnings.
 - [ ] Replace sample-threshold leading-silence trimming with VAD/padding that protects quiet consonants and breaths.
 - [ ] Add reproducible loudness normalization, short fades/crossfades, and placement validation while retaining natural pauses.
+- [ ] Review and preserve useful original work sounds (sewing machine, scissors, fabric handling) as a separate shared stem. Automate per-language narration/music/work-sound mixes with adjustable levels and speech ducking; retain all clean stems and require listening review. Do not assume quiet source audio is completely silent or fabricate source events.
 - [ ] Derive subtitle timing from final synthesized speech and approved semantic units.
 - [ ] Ensure Phase 5 can reconstruct valid cached audio inputs when Phase 4 is skipped.
 - [ ] Benchmark Gemini 3.8 Flash TTS, Vertex alternatives, ElevenLabs, and viable local TTS independently for EN/DE/ES/FR using native blind listening. Hungarian synthesis is optional and must not gate target-language candidates (D010).
@@ -63,7 +64,7 @@ Priorities reflect current validated workflow evidence. Product and architectura
 - [x] Publish and verify HU/EN/FR/DE/ES/IT branded titles/descriptions for `4sXe2lpaPqA`, verified product links and embedding enabled (2026-10-11; CODEX_HANDOFF.md).
 - [ ] Plan and validate English fallback for international viewers: current video still has Hungarian base metadata and silent Hungarian primary audio; preserve all six localizations when changing metadata base. English-primary exports for future uploads are proposed, not yet adopted or implemented. Do not promise deterministic language selection for Portuguese viewers.
 - [ ] Prepare a branded EZpiecer/Foltvilag custom thumbnail for the reference video; current auto-generated thumbnail remains unchanged.
-- [ ] Establish a repeatable music workflow with clean stems and previewed levels. Saved Studio music propagated to every language, but the requested change from 15% to 5% could not be applied; replacement-track behavior after Studio music edits remains untested.
+- [ ] Establish a repeatable music workflow with clean stems and previewed levels. Production Studio music remains at the last saved 15%. Private-copy listening tests confirmed 100% new music suppressed prior primary audio, while 5% retained it; the user closed low-level new-music addition as a way to reduce the old music. Prefer automated per-language mixes; replacement-track behavior after Studio music edits remains untested.
 - [x] Complete the user-approved revised six-language Google audio/subtitle replacement on YouTube video `4sXe2lpaPqA`, preserving the primary silent audio (details in CODEX_HANDOFF.md).
 - [x] Complete the approved read-only OAuth caption inventory/backup pilot on `4sXe2lpaPqA`: six exact SRT backups, eight successful calls, 1251 quota units (docs/YOUTUBE_API_PILOT.md).
 - [x] Validate bounded draft caption upload/update/download/delete through the API: eight successful calls, 1401 quota units; original six caption IDs preserved.
